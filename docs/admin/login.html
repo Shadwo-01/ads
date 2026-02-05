@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Login - Ads Blog</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <style>
+        body {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            background-color: var(--gray-50);
+        }
+    </style>
+</head>
+
+<body>
+    <div
+        style="background: var(--background); padding: 2.5rem; border-radius: 1rem; box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1); width: 100%; max-width: 400px; border: 1px solid var(--border);">
+        <h1 style="font-size: 1.5rem; font-weight: 700; margin-bottom: 0.5rem; text-align: center;">Admin Login</h1>
+        <p style="text-align: center; color: var(--gray-500); margin-bottom: 2rem;">Sign in to manage your blog.</p>
+
+        <form id="login-form">
+            <div style="margin-bottom: 1.5rem;">
+                <label style="display: block; font-weight: 500; margin-bottom: 0.5rem;">Email</label>
+                <input type="email" id="email" required
+                    style="width: 100%; padding: 0.75rem; border: 1px solid var(--border); border-radius: 0.5rem; background: var(--gray-50); color: var(--foreground);">
+            </div>
+
+            <div style="margin-bottom: 2rem;">
+                <label style="display: block; font-weight: 500; margin-bottom: 0.5rem;">Password</label>
+                <div style="position: relative;">
+                    <input type="password" id="password" required
+                        style="width: 100%; padding: 0.75rem; border: 1px solid var(--border); border-radius: 0.5rem; background: var(--gray-50); color: var(--foreground);">
+                    <button type="button" id="toggle-password"
+                        style="position: absolute; right: 0.75rem; top: 50%; transform: translateY(-50%); background: none; border: none; cursor: pointer; color: var(--gray-500);">
+                        👁️
+                    </button>
+                </div>
+            </div>
+
+            <div id="error-msg" style="color: #ef4444; font-size: 0.875rem; margin-bottom: 1rem; display: none;"></div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%;">Sign In</button>
+        </form>
+        <div style="text-align: center; margin-top: 1.5rem;">
+            <a href="../index.html" style="font-size: 0.875rem; color: var(--gray-500);">&larr; Back to Home</a>
+        </div>
+    </div>
+
+    <script type="module" src="js/login.js"></script>
+</body>
+
+</html>

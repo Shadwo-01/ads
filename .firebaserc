@@ -1,0 +1,11 @@
+{
+  "projects": {
+    "default": "ads-web-01"
+  },
+  "targets": {
+    "ads-web-01": {
+      "hosting": {}
+    }
+  },
+  "etags": {}
+}

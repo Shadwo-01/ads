@@ -1,0 +1,101 @@
+[debug] [2026-02-05T03:43:38.660Z] ----------------------------------------------------------------------
+[debug] [2026-02-05T03:43:38.662Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\vboxuser\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js deploy --only hosting --project ads-web-01 --debug
+[debug] [2026-02-05T03:43:38.663Z] CLI Version:   15.5.1
+[debug] [2026-02-05T03:43:38.663Z] Platform:      win32
+[debug] [2026-02-05T03:43:38.664Z] Node Version:  v25.2.1
+[debug] [2026-02-05T03:43:38.665Z] Time:          Thu Feb 05 2026 09:43:38 GMT+0600 (Bangladesh Standard Time)
+[debug] [2026-02-05T03:43:38.666Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2026-02-05T03:43:39.916Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-02-05T03:43:39.917Z] > authorizing via signed-in user (im.shadwo0992@gmail.com)
+[debug] [2026-02-05T03:43:39.917Z] [iam] checking project ads-web-01 for permissions ["firebase.projects.get","firebasehosting.sites.update"]
+[debug] [2026-02-05T03:43:39.918Z] Checked if tokens are valid: true, expires at: 1770265952393
+[debug] [2026-02-05T03:43:39.918Z] Checked if tokens are valid: true, expires at: 1770265952393
+[debug] [2026-02-05T03:43:39.919Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/ads-web-01:testIamPermissions [none]
+[debug] [2026-02-05T03:43:39.919Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/ads-web-01:testIamPermissions  x-goog-user-project=ads-web-01
+[debug] [2026-02-05T03:43:39.919Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/ads-web-01:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2026-02-05T03:43:41.250Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/ads-web-01:testIamPermissions 200
+[debug] [2026-02-05T03:43:41.250Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/ads-web-01:testIamPermissions {"permissions":["firebase.projects.get","firebasehosting.sites.update"]}
+[debug] [2026-02-05T03:43:41.251Z] Checked if tokens are valid: true, expires at: 1770265952393
+[debug] [2026-02-05T03:43:41.251Z] Checked if tokens are valid: true, expires at: 1770265952393
+[debug] [2026-02-05T03:43:41.251Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/ads-web-01 [none]
+[debug] [2026-02-05T03:43:41.740Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/ads-web-01 200
+[debug] [2026-02-05T03:43:41.740Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/ads-web-01 {"projectId":"ads-web-01","projectNumber":"719694878217","displayName":"adsweb","name":"projects/ads-web-01","resources":{"hostingSite":"ads-web-01"},"state":"ACTIVE","etag":"1_df3401ff-9d35-4eed-bde4-2172d3d04fd7"}
+[info] 
+[info] === Deploying to 'ads-web-01'...
+[info] 
+[info] i  deploying hosting 
+[debug] [2026-02-05T03:43:41.745Z] Checked if tokens are valid: true, expires at: 1770265952393
+[debug] [2026-02-05T03:43:41.745Z] Checked if tokens are valid: true, expires at: 1770265952393
+[debug] [2026-02-05T03:43:41.745Z] >>> [apiv2][query] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/ads-web-01/versions [none]
+[debug] [2026-02-05T03:43:41.745Z] >>> [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/ads-web-01/versions {"status":"CREATED","labels":{"deployment-tool":"cli-firebase"}}
+[debug] [2026-02-05T03:43:43.601Z] <<< [apiv2][status] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/ads-web-01/versions 200
+[debug] [2026-02-05T03:43:43.601Z] <<< [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/ads-web-01/versions {"name":"projects/719694878217/sites/ads-web-01/versions/967c351cf980993f","status":"CREATED","config":{},"labels":{"deployment-tool":"cli-firebase"}}
+[info] i  hosting[ads-web-01]: beginning deploy... 
+[info] i  hosting[ads-web-01]: found 13 files in dist 
+[debug] [2026-02-05T03:43:43.613Z] [hosting] uploading with 200 concurrency
+[debug] [2026-02-05T03:43:43.614Z] [hosting] hash cache [ZGlzdA] not populated
+[debug] [2026-02-05T03:43:43.623Z] Checked if tokens are valid: true, expires at: 1770265952393
+[debug] [2026-02-05T03:43:43.623Z] Checked if tokens are valid: true, expires at: 1770265952393
+[debug] [2026-02-05T03:43:43.625Z] [hosting] hash cache [ZGlzdA] stored for 13 files
+[debug] [2026-02-05T03:43:43.625Z] [hosting][hash queue][FINAL] {"max":7,"min":6,"avg":6.153846153846154,"active":0,"complete":13,"success":13,"errored":0,"retried":0,"total":13,"elapsed":11}
+[debug] [2026-02-05T03:43:43.625Z] >>> [apiv2][query] POST https://firebasehosting.googleapis.com/v1beta1/projects/719694878217/sites/ads-web-01/versions/967c351cf980993f:populateFiles [none]
+[debug] [2026-02-05T03:43:43.625Z] >>> [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/719694878217/sites/ads-web-01/versions/967c351cf980993f:populateFiles {"files":{"/post.html":"a27c183d3f2ce558b6d0ed3571e12a84c4935247f041bd594b4607f62b14664a","/index.html":"9b867af49e5b8211be499722dec7472de8679fa467b20733aa37367a966838cf","/js/post.js":"527c406927ed1c2ce4d8b0acc16dddb1de828699801880c44f40015de0fb8795","/404.html":"bcedd8afe0ed26667a6afc93db22efd1bcaf47c7e1dc33295be389033403c2be","/js/main.js":"29a79ceddaf72341f194801ee73ff92b1fd519bacc53e1f2cc8438f815f88fa3","/css/styles.css":"2482c294185aedacb86ad5b0fe67deca99aa1d57510d0e77e1bc10284b4fecf2","/admin/login.html":"e50fe2ad6f7daeafaccda80cdf4e05eab19391ec0e72355b6cfe4b668aa31183","/js/firebase-config.js":"94735ed19c82e8b154325acd4c677796568c4fb4dbff7e7fb048808b61026927","/admin/index.html":"9c4ba67dfe37ed9fcb8d893d7e5191f0b747ae873f24ac5760fd0295013daea9","/admin/js/login.js":"983e8e647675670e2d1837f08f51d4b41b282024b410d2ddc29e3cc99eb950c4","/admin/editor.html":"beb8ac9c1d15550421f6e19a9dd93d272bfb1c1df0581f9160dd15a385180682","/admin/js/dashboard.js":"a6a0b8e6f0941723b83de962c1f508283b67337c99c9f0dcd9059d27ab32fb39","/admin/js/editor.js":"ffb67959f69c5f406e67302986e2e38ce80cbec133c37f56cf0298804fd3b1ee"}}
+[debug] [2026-02-05T03:43:44.044Z] <<< [apiv2][status] POST https://firebasehosting.googleapis.com/v1beta1/projects/719694878217/sites/ads-web-01/versions/967c351cf980993f:populateFiles 200
+[debug] [2026-02-05T03:43:44.045Z] <<< [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/719694878217/sites/ads-web-01/versions/967c351cf980993f:populateFiles {"uploadUrl":"https://upload-firebasehosting.googleapis.com/upload/sites/ads-web-01/versions/967c351cf980993f/files"}
+[debug] [2026-02-05T03:43:44.045Z] [hosting][populate queue][FINAL] {"max":422,"min":422,"avg":422,"active":0,"complete":1,"success":1,"errored":0,"retried":0,"total":1,"elapsed":422}
+[debug] [2026-02-05T03:43:44.045Z] [hosting] uploads queued: 0
+[debug] [2026-02-05T03:43:44.045Z] [hosting][upload queue][FINAL] {"max":0,"min":9999999999,"avg":0,"active":0,"complete":0,"success":0,"errored":0,"retried":0,"total":0,"elapsed":1770263024045}
+[info] i  hosting: upload complete 
+[info] +  hosting[ads-web-01]: file upload complete 
+[debug] [2026-02-05T03:43:44.046Z] [hosting] deploy completed after 443ms
+[debug] [2026-02-05T03:43:44.046Z] [
+  {
+    "config": {
+      "public": "dist",
+      "cleanUrls": true,
+      "trailingSlash": false,
+      "ignore": [
+        "firebase.json",
+        "**/.*",
+        "**/node_modules/**"
+      ],
+      "headers": [
+        {
+          "source": "**/*.@(eot|otf|ttf|ttc|woff|font.css)",
+          "headers": [
+            {
+              "key": "Access-Control-Allow-Origin",
+              "value": "*"
+            }
+          ]
+        }
+      ],
+      "site": "ads-web-01"
+    },
+    "version": "projects/719694878217/sites/ads-web-01/versions/967c351cf980993f"
+  }
+]
+[info] i  hosting[ads-web-01]: finalizing version... 
+[debug] [2026-02-05T03:43:44.047Z] Checked if tokens are valid: true, expires at: 1770265952393
+[debug] [2026-02-05T03:43:44.047Z] Checked if tokens are valid: true, expires at: 1770265952393
+[debug] [2026-02-05T03:43:44.047Z] >>> [apiv2][query] PATCH https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/ads-web-01/versions/967c351cf980993f updateMask=status%2Cconfig
+[debug] [2026-02-05T03:43:44.048Z] >>> [apiv2][body] PATCH https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/ads-web-01/versions/967c351cf980993f {"status":"FINALIZED","config":{"headers":[{"glob":"**/*.@(eot|otf|ttf|ttc|woff|font.css)","headers":{"Access-Control-Allow-Origin":"*"}}],"cleanUrls":true,"trailingSlashBehavior":"REMOVE"}}
+[debug] [2026-02-05T03:43:44.495Z] <<< [apiv2][status] PATCH https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/ads-web-01/versions/967c351cf980993f 200
+[debug] [2026-02-05T03:43:44.495Z] <<< [apiv2][body] PATCH https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/ads-web-01/versions/967c351cf980993f {"name":"projects/719694878217/sites/ads-web-01/versions/967c351cf980993f","status":"FINALIZED","config":{"headers":[{"headers":{"Access-Control-Allow-Origin":"*"},"glob":"**/*.@(eot|otf|ttf|ttc|woff|font.css)"}],"cleanUrls":true,"trailingSlashBehavior":"REMOVE"},"labels":{"deployment-tool":"cli-firebase"},"createTime":"2026-02-05T03:44:24.814604Z","createUser":{"email":"im.shadwo0992@gmail.com"},"finalizeTime":"2026-02-05T03:44:25.942146Z","finalizeUser":{"email":"im.shadwo0992@gmail.com"}}
+[debug] [2026-02-05T03:43:44.495Z] [hosting] finalized version for ads-web-01:[object Object]
+[info] +  hosting[ads-web-01]: version finalized 
+[info] i  hosting[ads-web-01]: releasing new version... 
+[debug] [2026-02-05T03:43:44.495Z] Checked if tokens are valid: true, expires at: 1770265952393
+[debug] [2026-02-05T03:43:44.495Z] Checked if tokens are valid: true, expires at: 1770265952393
+[debug] [2026-02-05T03:43:44.495Z] >>> [apiv2][query] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/ads-web-01/channels/live/releases versionName=projects%2F719694878217%2Fsites%2Fads-web-01%2Fversions%2F967c351cf980993f
+[debug] [2026-02-05T03:43:44.495Z] >>> [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/ads-web-01/channels/live/releases {}
+[debug] [2026-02-05T03:43:44.875Z] <<< [apiv2][status] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/ads-web-01/channels/live/releases 200
+[debug] [2026-02-05T03:43:44.875Z] <<< [apiv2][body] POST https://firebasehosting.googleapis.com/v1beta1/projects/-/sites/ads-web-01/channels/live/releases {"name":"projects/719694878217/sites/ads-web-01/channels/live/releases/1770263065781000","version":{"name":"projects/719694878217/sites/ads-web-01/versions/967c351cf980993f","status":"FINALIZED","config":{"headers":[{"headers":{"Access-Control-Allow-Origin":"*"},"glob":"**/*.@(eot|otf|ttf|ttc|woff|font.css)"}],"cleanUrls":true,"trailingSlashBehavior":"REMOVE"},"labels":{"deployment-tool":"cli-firebase"},"createTime":"2026-02-05T03:44:24.814604Z","createUser":{"email":"im.shadwo0992@gmail.com","imageUrl":"https://lh3.googleusercontent.com/a/ACg8ocLOY-V4NAwsHGG_1_6P_ycP8otHQRS-brR76jr6J2n0sjS-YUU"},"finalizeTime":"2026-02-05T03:44:25.942146Z","finalizeUser":{"email":"im.shadwo0992@gmail.com","imageUrl":"https://lh3.googleusercontent.com/a/ACg8ocLOY-V4NAwsHGG_1_6P_ycP8otHQRS-brR76jr6J2n0sjS-YUU"}},"type":"DEPLOY","releaseTime":"2026-02-05T03:44:25.781Z","releaseUser":{"email":"im.shadwo0992@gmail.com","imageUrl":"https://lh3.googleusercontent.com/a/ACg8ocLOY-V4NAwsHGG_1_6P_ycP8otHQRS-brR76jr6J2n0sjS-YUU"}}
+[debug] [2026-02-05T03:43:44.875Z] [hosting] release: {"name":"projects/719694878217/sites/ads-web-01/channels/live/releases/1770263065781000","version":{"name":"projects/719694878217/sites/ads-web-01/versions/967c351cf980993f","status":"FINALIZED","config":{"headers":[{"headers":{"Access-Control-Allow-Origin":"*"},"glob":"**/*.@(eot|otf|ttf|ttc|woff|font.css)"}],"cleanUrls":true,"trailingSlashBehavior":"REMOVE"},"labels":{"deployment-tool":"cli-firebase"},"createTime":"2026-02-05T03:44:24.814604Z","createUser":{"email":"im.shadwo0992@gmail.com","imageUrl":"https://lh3.googleusercontent.com/a/ACg8ocLOY-V4NAwsHGG_1_6P_ycP8otHQRS-brR76jr6J2n0sjS-YUU"},"finalizeTime":"2026-02-05T03:44:25.942146Z","finalizeUser":{"email":"im.shadwo0992@gmail.com","imageUrl":"https://lh3.googleusercontent.com/a/ACg8ocLOY-V4NAwsHGG_1_6P_ycP8otHQRS-brR76jr6J2n0sjS-YUU"}},"type":"DEPLOY","releaseTime":"2026-02-05T03:44:25.781Z","releaseUser":{"email":"im.shadwo0992@gmail.com","imageUrl":"https://lh3.googleusercontent.com/a/ACg8ocLOY-V4NAwsHGG_1_6P_ycP8otHQRS-brR76jr6J2n0sjS-YUU"}}
+[info] +  hosting[ads-web-01]: release complete 
+[info] 
+[info] +  Deploy complete! 
+[info] 
+[info] Project Console: https://console.firebase.google.com/project/ads-web-01/overview
+[info] Hosting URL: https://ads-web-01.web.app
